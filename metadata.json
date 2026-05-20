@@ -1,0 +1,6 @@
+{
+  "name": "Æther",
+  "description": "A calm, cinematic monochrome operating system and curated ecosystem for digital assets, presets, and creator expression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
